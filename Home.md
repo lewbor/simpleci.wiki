@@ -8,3 +8,4 @@ Todo:
 * Create cache component (without docker volumes, something like travis-ci cache)
 * User admin, user permissions on projects
 * Page with currently running jobs (for admin)
+* Automatically add push hook
