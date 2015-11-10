@@ -5,3 +5,4 @@ Todo:
 * worker: check that linked services are running before start the build
 * Share build images and service config. Allow to use custom images
 * Test, Test, Test!
+* Create cache component (without docker volumes, something like travis-ci cache)
