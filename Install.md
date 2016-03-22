@@ -1,16 +1,15 @@
-# Установка SimpleCI
+# Installation
 
-Рекомендованным способом является установка системы с помощью docker и docker-compose. Пример конфигурацинного файла для docker-compose можно найти в каталоге examples/local.
-Перед запуском необходимо отредактировать параметры в файле parameters.env:
-* SECRET - секретный ключ, который используется для безопасного обмена данными между компонентами системы. Пример: HOST=691bc3ec-f011-11e5-9ce9-5e5517507c66
+The recommend way to install SimpleCI is to using docker and docker-compose. You can find examples of docker-compose config file in examples/local directory of this repository.
+Before run, you need to edit some parameters in parameters.env file:
+* SECRET - key using to secure data exchange before system components. Example: HOST=691bc3ec-f011-11e5-9ce9-5e5517507c66
 
-При первом запуске создается пользователь по умолчанию admin:admin. Позднее, можно изменить учетные данные в настрофке профиля пользователя.
+If you run SimpleCI for a first time, a default user admin:admin will created. You can edit user settings in Profile page.
 
-# Настройка
+# Settings
 
-После первого запуска необходимо также настроить параметры системы. Это можно сделать в разделе Settins. 
+After first run you also need to set up some global settings on Settings page.
 
 # GCE
 
-[GCE](https://cloud.google.com/compute/) можно использовать как один из провайдеров для запуска тестов. Виртуальные машины создаются при появлении новых задач, и завершаются, когда все задачи обработаны. Для использования GCE вместе с simpleci необходимо:
-TODO 
+[GCE](https://cloud.google.com/compute/) can be used for running tests. TODO description
