@@ -1,6 +1,6 @@
-# Архитектура системы
+# System architecture
 
-SimpleCI состоит из нескольких независимых частей:
-- [frontend](https://github.com/simpleci/frontend) - Web-интерфейс приложения
-- [dispatcher](https://github.com/simpleci/dispatcher) - Компонент, отвечающий за координацию между веб-интерфейсом и worker - создание задач, обработке билд-логов и т.д.
-- [worker](https://github.com/simpleci/worker) - Запускает задачи
+SimpleCI consist of some independent components:
+- [frontend](https://github.com/simpleci/frontend) - Frontend part
+- [dispatcher](https://github.com/simpleci/dispatcher) - Creates a build jobs, logs processing, etc.
+- [worker](https://github.com/simpleci/worker) - Run jobs and transfer job logs to dispatcher.
