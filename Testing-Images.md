@@ -1,11 +1,11 @@
-# Образы для тестирования
+# Testing images
 
-* [lewbor/docker-images-php](https://github.com/lewbor/docker-images-php) - Тестирование php-проектов. В образе собраны php 5.4, 5.5, 5,6, 7.0. Управление версиями php осуществляется при помощи phpbew.
+* [lewbor/docker-images-php](https://github.com/lewbor/docker-images-php) - Image for php projects testing. It has a  php 5.4, 5.5, 5,6, 7.0. Php versions are managed using phpbew.
 
-# Создание собственного образа
+# Creating a own image
 
-В дополнение к имеющимся образам, вы также можете создать собственный образ для тестирования вашего проекта. К образу предъявляются следующие требования:
-* Пользователь simpleci с паролем simpleci
-* Запущенный ssh-демон
-* Запуск sudo без пароля для пользователя simpleci
-* Установленные программы: git, md5diff
+You can use a own docker image to test your project. The image must meet the following requirements:
+* Contain user simpleci with password simpleci
+* ssh-daemon
+* Allow to run sudo for user simpleci without password confirmation
+* Installed programms: git, md5diff
