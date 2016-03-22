@@ -1,5 +1,5 @@
-# Формат .simpleci.yml
+# .simpleci.yml format
 
-Примеры конфигурационных файлов:
+Examples of configuration files:
 [Sylius](https://github.com/lewbor/Sylius/blob/master/.simpleci.yml), [Magento2](https://github.com/lewbor/magento2/blob/develop/.simpleci.yml)
-TODO: Описание формата конфигурационного файла
+TODO: file format description
