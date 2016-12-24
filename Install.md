@@ -1,6 +1,6 @@
 # Installation
 
-The recommend way to install SimpleCI is to using docker and docker-compose. You can find examples of docker-compose config file in examples/local directory of this repository.
+The recommend way to install SimpleCI is to using docker and docker-compose. You can find examples of docker-compose config file in [examples](https://github.com/simpleci/simpleci/tree/master/examples) directory .
 Before run, you need to edit some parameters in parameters.env file:
 * SECRET - key using to secure data exchange before system components. Example: HOST=691bc3ec-f011-11e5-9ce9-5e5517507c66
 
