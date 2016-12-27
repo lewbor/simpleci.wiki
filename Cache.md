@@ -1,0 +1,1 @@
+Cache settings can be defined in .simpleci.yml file in cache section
