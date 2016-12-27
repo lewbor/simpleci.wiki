@@ -13,7 +13,7 @@ To configure project you need to add .simpleci.yml config file in root of your r
 Stage description consist of following sections:
 * matrix - list of config of docker images. There are one build image and multiple links
 * env - global environment vars for all jobs in stage
-* cache - project cache description
+* cache - project cache description. [More info](https://github.com/simpleci/simpleci/wiki/Cache)
 * before_script
 * script
 * after_success
@@ -21,7 +21,7 @@ Stage description consist of following sections:
 * after_script
 
 ## Build images
-For running builds you need to specify a docker image. There are a common build images but you can buildyou own image for your project. [More ifno about images](https://github.com/simpleci/simpleci/wiki/Testing-Images)
+For running builds you need to specify a docker image. There are a common build images but you can buildyou own image for your project. [More info about images](https://github.com/simpleci/simpleci/wiki/Testing-Images)
 
 ## External runners
 SimpleCI can use external providers (like Google compute) to run you builds. [More info about providers](https://github.com/simpleci/simpleci/wiki/Providers)
