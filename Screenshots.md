@@ -8,4 +8,4 @@
 
 ### Settings page
 
-[https://raw.githubusercontent.com/simpleci/simpleci/master/docs/screenshots/settings.png](Settings)
+![Settings](https://raw.githubusercontent.com/simpleci/simpleci/master/docs/screenshots/settings.png)
