@@ -17,4 +17,4 @@ When cache downloaded, it will extracted to _directories_. If build finished suc
 ## Cache storage
 
 SimpleCI now supports 2 type of cache storage - S3-like storage and Google storage. If you run builds on Google compute then use Google storage - traffic between Google compute and google storage is free. 
-You can also use [Minio](https://github.com/minio/minio) as s2-compatible storage.
+You can also use [Minio](https://github.com/minio/minio) as S3-compatible storage.
