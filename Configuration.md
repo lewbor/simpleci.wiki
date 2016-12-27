@@ -20,6 +20,9 @@ Stage description consist of following sections:
 * after_failure
 * after_script
 
+# Build images
+For running builds you need to specify a docker image. There are a common build images but you can buildyou own image for your project. [More ifno about images](https://github.com/simpleci/simpleci/wiki/Testing-Images)
+
 # Examples
 Examples of configuration files:
 [Sylius](https://github.com/lewbor/Sylius/blob/simpleci_testing/.simpleci.yml),
