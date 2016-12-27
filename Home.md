@@ -1,6 +1,9 @@
 ## SimpleCI documentation
 
 * [Installation](https://github.com/simpleci/simpleci/wiki/Install)
-* [Usage](https://github.com/simpleci/simpleci/wiki/Config)   
+* [Configuration](https://github.com/simpleci/simpleci/wiki/Configuration)  
+
+## For developers
+ 
 * [System architecture](https://github.com/simpleci/simpleci/wiki/Architecture)
 
