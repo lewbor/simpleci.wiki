@@ -5,7 +5,7 @@ Before run, you need to edit some parameters in parameters.env file:
 * SECRET - key using to secure data exchange before system components. Example: SECRET=some_secrev_value
 * APP_HOST - name of host with running simpleci instance. Example: APP_HOST=http://your.host Host name is need to generate correct external url (push hook, etc).
 
-If you run SimpleCI for a first time, a default user admin:admin will created. You can login and then edit user settings in Settings page.
+If you run SimpleCI for a first time, a default user **admin:admin** will created. You can login and then edit user settings in Settings page.
 
 # Settings
 
