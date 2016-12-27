@@ -1,6 +1,6 @@
 # Todo list
 
-* build notifications
-* user management
-* access rights for project
-* Refresh data on project/build/job page without page reloading
+* Run job manually from web interface
+* Build notifications - email, slack, ..
+* More providers - Amazon, Digital ocean, ..
+* User access rights management
