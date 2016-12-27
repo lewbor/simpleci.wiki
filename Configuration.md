@@ -24,7 +24,7 @@ Stage description consist of following sections:
 For running builds you need to specify a docker image. There are a common build images but you can buildyou own image for your project. [More ifno about images](https://github.com/simpleci/simpleci/wiki/Testing-Images)
 
 ## External runners
-SimpleCI can use external providers (like Google compute) to run you builds. [More ifno about providers](https://github.com/simpleci/simpleci/wiki/Providers)
+SimpleCI can use external providers (like Google compute) to run you builds. [More info about providers](https://github.com/simpleci/simpleci/wiki/Providers)
 
 ## Examples
 Examples of configuration files:
