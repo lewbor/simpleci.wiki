@@ -1,7 +1,7 @@
 # Todo list
 
 * Display information about containers in build log
-* Add build startup type (push, manually) to build, display it
+* Add build trigger type (push, manually) and user who trigger a build
 * Job start type - auto and manually (like gitlab)
 * Add integration with gitlab and gitlhub task api
 * Secure env vars
