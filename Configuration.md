@@ -28,5 +28,5 @@ SimpleCI can use external providers (like Google compute) to run you builds. [Mo
 
 ## Examples
 Examples of configuration files:
-[Sylius](https://github.com/lewbor/Sylius/blob/simpleci_testing/.simpleci.yml),
-[Magento2](https://github.com/lewbor/magento2/blob/simpleci_testing/.simpleci.yml)
+[Sylius](https://github.com/lewbor/simpleci.examples.Sylius/blob/simpleci_testing/.simpleci.yml),
+[Magento2](https://github.com/lewbor/simpleci.examples.magento2/blob/simpleci_testing/.simpleci.yml)
