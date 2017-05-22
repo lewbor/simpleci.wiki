@@ -5,5 +5,4 @@
 
 ## For developers
  
-* [System architecture](https://github.com/simpleci/simpleci/wiki/Architecture)
 * [Todo list](https://github.com/simpleci/simpleci/wiki/Todo)
